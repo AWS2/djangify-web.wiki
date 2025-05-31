@@ -8,3 +8,6 @@ Here you will find various complementary elements of the project, such as archit
 # Color palette
 Light Theme:
 ![colors_light](https://github.com/user-attachments/assets/b532b842-5aca-4ec9-b910-69d756ad4996)
+
+# DB diagram (ERD)
+![ERD_Djangify](https://github.com/user-attachments/assets/3c2fb13f-5c33-4624-9d41-275c90803ad5)
