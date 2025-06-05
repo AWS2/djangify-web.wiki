@@ -10,5 +10,5 @@ Light Theme:
 ![colors_light](https://github.com/user-attachments/assets/b532b842-5aca-4ec9-b910-69d756ad4996)
 
 # DB diagram (ERD)
-![ERD_Djangify](https://github.com/user-attachments/assets/7fe5b8aa-4de9-4111-b2ff-f915cae6bd0b)
+![ERD_Djangify](https://github.com/user-attachments/assets/7e747d35-5848-439b-8a1e-a5bd8577cecd)
 
